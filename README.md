@@ -1,58 +1,35 @@
-# Welcome to your Lovable project
+﻿# Bonnke-s-Portfolio
 
-## Project info
+This repository contains the source for a personal portfolio web app built with Vite + React + TypeScript.
 
-**URL**: https://lovable.dev/projects/b701e0fc-d6b1-413d-a52b-fb67c310e5e2
+## Quick start (local development)
 
-## How can I edit this code?
-
-There are several ways of editing your application.
-
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/b701e0fc-d6b1-413d-a52b-fb67c310e5e2) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
+1. Clone the repository:
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+git clone https://github.com/Rainhard-Bonnke/Bonnke-s-Portfolio.git
+cd Bonnke-s-Portfolio
+```
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+2. Install dependencies and run the dev server:
 
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+```sh
+npm install
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+## Build for production
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+```sh
+npm run build
+```
 
-**Use GitHub Codespaces**
+## Contributing
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+- Create a feature branch, make changes, then open a pull request to `main`.
+- Run tests (if any) and ensure the dev server builds locally before submitting a PR.
 
-## What technologies are used for this project?
-
-This project is built with:
+## Technologies
 
 - Vite
 - TypeScript
@@ -60,14 +37,10 @@ This project is built with:
 - shadcn-ui
 - Tailwind CSS
 
-## How can I deploy this project?
+## Deployment
 
-Simply open [Lovable](https://lovable.dev/projects/b701e0fc-d6b1-413d-a52b-fb67c310e5e2) and click on Share -> Publish.
+Deploy the `dist` folder to any static host (Vercel, Netlify, GitHub Pages). For SSG-friendly hosts, set the build command to `npm run build` and the output/publish directory to `dist`.
 
-## Can I connect a custom domain to my Lovable project?
+## License
 
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+This project is available under the MIT License — see `LICENSE` if present.
