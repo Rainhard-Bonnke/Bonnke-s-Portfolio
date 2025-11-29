@@ -43,6 +43,21 @@ const Footer = () => {
               >
                 <Mail className="h-5 w-5" />
               </a>
+              {/* Download CV */}
+              <a
+                href="/CV_Reinhard_Bonnke.pdf"
+                download="Rainhard_Bonnke_CV.pdf"
+                className="p-3 rounded-lg bg-secondary hover:bg-primary/20 transition-colors flex items-center gap-2"
+                aria-label="Download CV"
+                title="Download CV"
+              >
+                <svg className="h-5 w-5" viewBox="0 0 24 24" fill="none" aria-hidden>
+                  <path d="M12 3v12" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+                  <path d="M8 9l4 4 4-4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+                  <path d="M21 21H3" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+                </svg>
+                <span className="text-sm">Download CV</span>
+              </a>
             </div>
           </div>
 
