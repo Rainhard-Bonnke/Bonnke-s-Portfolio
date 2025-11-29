@@ -8,6 +8,7 @@ import Certifications from "@/components/Certifications";
 import Testimonials from "@/components/Testimonials";
 import CallToAction from "@/components/CallToAction";
 import Contact from "@/components/Contact";
+import Footer from "@/components/Footer";
 
 const Index = () => {
   return (
@@ -24,11 +25,7 @@ const Index = () => {
         <CallToAction />
         <Contact />
       </main>
-      <footer className="py-8 border-t border-border">
-        <div className="container text-center text-muted-foreground">
-          <p>© 2025 Reinhard Bonnke Ochieng. Innovate. Elevate. Inspire.</p>
-        </div>
-      </footer>
+      <Footer />
     </div>
   );
 };
